@@ -11,6 +11,8 @@ Um sistema de agentes que roda no meu computador e faz trabalho real de engenhar
 `Python 3.12` `Flask` `LangGraph` `SSE` `React 19` `TypeScript` `Vite` `Tailwind 4` `Three.js` `Monaco`<br/>
 `Ollama` `NVIDIA` `Gemini` `ChromaDB` `SQLite` `BM25` `FlashRank` `MCP` `Playwright` `Serena` `pytest`
 
+[🇺🇸 Read in English](README.en.md)
+
 </div>
 
 ---
